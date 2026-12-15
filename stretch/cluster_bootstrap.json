@@ -1,0 +1,71 @@
+{
+  "A_my_data": {
+    "v1": {
+      "success_rate": 0.85,
+      "icc": 0.10502283105022828,
+      "episode_ci": [
+        0.75,
+        0.9333333333333333
+      ],
+      "cluster_ci": [
+        0.75,
+        0.95
+      ],
+      "width_ratio": 1.0909090909090906
+    },
+    "v2_monolith": {
+      "success_rate": 0.08333333333333333,
+      "icc": -0.07692307692307687,
+      "episode_ci": [
+        0.016666666666666666,
+        0.15
+      ],
+      "cluster_ci": [
+        0.03333333333333333,
+        0.15
+      ],
+      "width_ratio": 0.875
+    },
+    "v2_staged_patch": {
+      "success_rate": 0.9833333333333333,
+      "icc": 0.0,
+      "episode_ci": [
+        0.95,
+        1.0
+      ],
+      "cluster_ci": [
+        0.95,
+        1.0
+      ],
+      "width_ratio": 1.0
+    }
+  },
+  "B_correlated": {
+    "PercMLP": {
+      "success_rate": 0.4,
+      "icc": 1.0,
+      "episode_ci": [
+        0.26666666666666666,
+        0.5166666666666667
+      ],
+      "cluster_ci": [
+        0.2,
+        0.6666666666666666
+      ],
+      "width_ratio": 1.866666666666666
+    },
+    "SafeRule": {
+      "success_rate": 1.0,
+      "icc": 0.0,
+      "episode_ci": [
+        1.0,
+        1.0
+      ],
+      "cluster_ci": [
+        1.0,
+        1.0
+      ],
+      "width_ratio": null
+    }
+  }
+}

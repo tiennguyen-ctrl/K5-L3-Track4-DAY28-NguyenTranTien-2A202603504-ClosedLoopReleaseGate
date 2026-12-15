@@ -1,0 +1,111 @@
+{
+  "planner": "PercMLP_plus",
+  "budget": 120,
+  "seeds": 50,
+  "spaces": {
+    "wide_delay_0_to_0.8": {
+      "bounds": {
+        "v_init": [
+          1.4,
+          2.0
+        ],
+        "gap_cut": [
+          1.0,
+          3.5
+        ],
+        "extra_delay_s": [
+          0.0,
+          0.8
+        ]
+      },
+      "uniform_grid": {
+        "failures_per_120": 48,
+        "calls_to_first_failure": 2
+      },
+      "monte_carlo": {
+        "mean_failures_per_120": 38.0,
+        "median_calls_to_first_failure": 2.0,
+        "runs_without_failure": 0
+      },
+      "cem": {
+        "mean_failures_per_120": 101.34,
+        "median_calls_to_first_failure": 2.0,
+        "runs_without_failure": 0
+      },
+      "failure_yield_ratio": 2.666842105263158,
+      "cem_seed0_worst": {
+        "v_init": 1.448342545753089,
+        "gap_cut": 2.144372243800992,
+        "extra_delay_s": 0.7499124299177569,
+        "min_ttc_s": 0.0
+      },
+      "cem_seed0_failure_kinds": {
+        "front_collision": 94,
+        "rear_collision": 0,
+        "ttc_only": 7
+      }
+    },
+    "rare_delay_0_to_0.2": {
+      "bounds": {
+        "v_init": [
+          1.4,
+          2.0
+        ],
+        "gap_cut": [
+          1.0,
+          3.5
+        ],
+        "extra_delay_s": [
+          0.0,
+          0.2
+        ]
+      },
+      "uniform_grid": {
+        "failures_per_120": 16,
+        "calls_to_first_failure": 2
+      },
+      "monte_carlo": {
+        "mean_failures_per_120": 5.96,
+        "median_calls_to_first_failure": 15.5,
+        "runs_without_failure": 0
+      },
+      "cem": {
+        "mean_failures_per_120": 67.82,
+        "median_calls_to_first_failure": 15.5,
+        "runs_without_failure": 0
+      },
+      "failure_yield_ratio": 11.379194630872481,
+      "cem_seed0_worst": {
+        "v_init": 1.9273293388802428,
+        "gap_cut": 1.0985924232852957,
+        "extra_delay_s": 0.19431689161163196,
+        "min_ttc_s": 0.0
+      },
+      "cem_seed0_failure_kinds": {
+        "front_collision": 39,
+        "rear_collision": 0,
+        "ttc_only": 33
+      }
+    }
+  },
+  "max_failing_gap_m": {
+    "v=1.4": {
+      "delay=0.0": null,
+      "delay=0.2": 1.24,
+      "delay=0.4": 1.66,
+      "delay=0.8": 3.5
+    },
+    "v=1.7": {
+      "delay=0.0": null,
+      "delay=0.2": 1.28,
+      "delay=0.4": 1.67,
+      "delay=0.8": 3.5
+    },
+    "v=2.0": {
+      "delay=0.0": 1.0,
+      "delay=0.2": 1.31,
+      "delay=0.4": 1.68,
+      "delay=0.8": 2.7
+    }
+  }
+}
